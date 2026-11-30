@@ -1,0 +1,5 @@
+{
+  "name": "barre-utilisation-hebdo",
+  "owner": { "name": "mathis1231" },
+  "plugins": [{ "name": "weekly-usage-bar", "source": "./" }]
+}
